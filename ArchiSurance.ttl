@@ -1,0 +1,1911 @@
+
+<https://example.org/archi/model/id-46293> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46293" .
+
+<https://example.org/archi/model/id-46294> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46294" .
+
+<https://example.org/archi/model/id-46296> a <https://purl.org/archimate#BusinessEvent>;
+  <https://purl.org/archimate#identifier> "id-46296" .
+
+<https://example.org/archi/model/id-46298> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46298" .
+
+<https://example.org/archi/model/id-46299> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46299" .
+
+<https://example.org/archi/model/id-46301> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46301" .
+
+<https://example.org/archi/model/id-46302> a <https://purl.org/archimate#Plateau>;
+  <https://purl.org/archimate#identifier> "id-46302" .
+
+<https://example.org/archi/model/id-46304> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46304" .
+
+<https://example.org/archi/model/id-46306> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46306" .
+
+<https://example.org/archi/model/id-46307> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46307" .
+
+<https://example.org/archi/model/id-46309> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46309" .
+
+<https://example.org/archi/model/id-46310> a <https://purl.org/archimate#Plateau>;
+  <https://purl.org/archimate#identifier> "id-46310" .
+
+<https://example.org/archi/model/id-46312> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46312" .
+
+<https://example.org/archi/model/id-46315> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46315" .
+
+<https://example.org/archi/model/id-46316> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-46316" .
+
+<https://example.org/archi/model/id-46318> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46318" .
+
+<https://example.org/archi/model/id-46319> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46319" .
+
+<https://example.org/archi/model/id-46321> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46321" .
+
+<https://example.org/archi/model/id-46322> a <https://purl.org/archimate#ValueStream>;
+  <https://purl.org/archimate#identifier> "id-46322" .
+
+<https://example.org/archi/model/id-46324> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46324" .
+
+<https://example.org/archi/model/id-46325> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46325" .
+
+<https://example.org/archi/model/id-46327> a <https://purl.org/archimate#Plateau>;
+  <https://purl.org/archimate#identifier> "id-46327" .
+
+<https://example.org/archi/model/id-46329> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46329" .
+
+<https://example.org/archi/model/id-46330> a <https://purl.org/archimate#ValueStream>;
+  <https://purl.org/archimate#identifier> "id-46330" .
+
+<https://example.org/archi/model/id-46332> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46332" .
+
+<https://example.org/archi/model/id-46333> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46333" .
+
+<https://example.org/archi/model/id-46335> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46335" .
+
+<https://example.org/archi/model/id-46336> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-46336" .
+
+<https://example.org/archi/model/id-46338> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46338" .
+
+<https://example.org/archi/model/id-46339> a <https://purl.org/archimate#Plateau>;
+  <https://purl.org/archimate#identifier> "id-46339" .
+
+<https://example.org/archi/model/id-46341> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46341" .
+
+<https://example.org/archi/model/id-46342> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46342" .
+
+<https://example.org/archi/model/id-46343> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46343" .
+
+<https://example.org/archi/model/id-46344> a <https://purl.org/archimate#Junction>;
+  <https://purl.org/archimate#identifier> "id-46344" .
+
+<https://example.org/archi/model/id-46353> a <https://purl.org/archimate#ValueStream>;
+  <https://purl.org/archimate#identifier> "id-46353" .
+
+<https://example.org/archi/model/id-46355> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46355" .
+
+<https://example.org/archi/model/id-46356> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46356" .
+
+<https://example.org/archi/model/id-46357> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46357" .
+
+<https://example.org/archi/model/id-46358> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46358" .
+
+<https://example.org/archi/model/id-46359> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46359" .
+
+<https://example.org/archi/model/id-46360> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46360" .
+
+<https://example.org/archi/model/id-46361> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46361" .
+
+<https://example.org/archi/model/id-46366> a <https://purl.org/archimate#ValueStream>;
+  <https://purl.org/archimate#identifier> "id-46366" .
+
+<https://example.org/archi/model/id-46369> a <https://purl.org/archimate#ValueStream>;
+  <https://purl.org/archimate#identifier> "id-46369" .
+
+<https://example.org/archi/model/id-46371> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46371" .
+
+<https://example.org/archi/model/id-46375> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46375" .
+
+<https://example.org/archi/model/id-46377> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46377" .
+
+<https://example.org/archi/model/id-46379> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46379" .
+
+<https://example.org/archi/model/id-46384> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46384" .
+
+<https://example.org/archi/model/id-46386> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46386" .
+
+<https://example.org/archi/model/id-46391> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46391" .
+
+<https://example.org/archi/model/id-46394> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46394" .
+
+<https://example.org/archi/model/id-46396> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46396" .
+
+<https://example.org/archi/model/id-46399> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46399" .
+
+<https://example.org/archi/model/id-46401> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46401" .
+
+<https://example.org/archi/model/id-46405> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46405" .
+
+<https://example.org/archi/model/id-46407> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46407" .
+
+<https://example.org/archi/model/id-46409> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46409" .
+
+<https://example.org/archi/model/id-46411> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46411" .
+
+<https://example.org/archi/model/id-46413> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46413" .
+
+<https://example.org/archi/model/id-46415> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46415" .
+
+<https://example.org/archi/model/id-46418> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46418" .
+
+<https://example.org/archi/model/id-46420> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46420" .
+
+<https://example.org/archi/model/id-46425> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46425" .
+
+<https://example.org/archi/model/id-46427> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46427" .
+
+<https://example.org/archi/model/id-46429> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46429" .
+
+<https://example.org/archi/model/id-46431> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46431" .
+
+<https://example.org/archi/model/id-46433> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46433" .
+
+<https://example.org/archi/model/id-46435> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46435" .
+
+<https://example.org/archi/model/id-46437> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46437" .
+
+<https://example.org/archi/model/id-46439> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46439" .
+
+<https://example.org/archi/model/id-46441> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46441" .
+
+<https://example.org/archi/model/id-46443> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46443" .
+
+<https://example.org/archi/model/id-46447> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46447" .
+
+<https://example.org/archi/model/id-46449> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46449" .
+
+<https://example.org/archi/model/id-46451> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46451" .
+
+<https://example.org/archi/model/id-46454> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46454" .
+
+<https://example.org/archi/model/id-46456> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46456" .
+
+<https://example.org/archi/model/id-46458> a <https://purl.org/archimate#Capability>;
+  <https://purl.org/archimate#identifier> "id-46458" .
+
+<https://example.org/archi/model/id-46497> a <https://purl.org/archimate#Requirement>;
+  <https://purl.org/archimate#identifier> "id-46497" .
+
+<https://example.org/archi/model/id-46499> a <https://purl.org/archimate#Principle>;
+  <https://purl.org/archimate#identifier> "id-46499" .
+
+<https://example.org/archi/model/id-46501> a <https://purl.org/archimate#Requirement>;
+  <https://purl.org/archimate#identifier> "id-46501" .
+
+<https://example.org/archi/model/id-46503> a <https://purl.org/archimate#Requirement>;
+  <https://purl.org/archimate#identifier> "id-46503" .
+
+<https://example.org/archi/model/id-46512> a <https://purl.org/archimate#Requirement>;
+  <https://purl.org/archimate#identifier> "id-46512" .
+
+<https://example.org/archi/model/id-46517> a <https://purl.org/archimate#Principle>;
+  <https://purl.org/archimate#identifier> "id-46517" .
+
+<https://example.org/archi/model/id-46547> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-46547" .
+
+<https://example.org/archi/model/id-46549> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46549" .
+
+<https://example.org/archi/model/id-46552> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46552" .
+
+<https://example.org/archi/model/id-46557> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-46557" .
+
+<https://example.org/archi/model/id-46559> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46559" .
+
+<https://example.org/archi/model/id-46561> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46561" .
+
+<https://example.org/archi/model/id-46563> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-46563" .
+
+<https://example.org/archi/model/id-46565> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-46565" .
+
+<https://example.org/archi/model/id-46569> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-46569" .
+
+<https://example.org/archi/model/id-46571> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-46571" .
+
+<https://example.org/archi/model/id-46574> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-46574" .
+
+<https://example.org/archi/model/id-46576> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46576" .
+
+<https://example.org/archi/model/id-46578> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-46578" .
+
+<https://example.org/archi/model/id-46594> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46594" .
+
+<https://example.org/archi/model/id-46595> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46595" .
+
+<https://example.org/archi/model/id-46596> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46596" .
+
+<https://example.org/archi/model/id-46607> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46607" .
+
+<https://example.org/archi/model/id-46608> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46608" .
+
+<https://example.org/archi/model/id-46611> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46611" .
+
+<https://example.org/archi/model/id-46613> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46613" .
+
+<https://example.org/archi/model/id-46617> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46617" .
+
+<https://example.org/archi/model/id-46619> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46619" .
+
+<https://example.org/archi/model/id-46621> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46621" .
+
+<https://example.org/archi/model/id-46623> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46623" .
+
+<https://example.org/archi/model/id-46625> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46625" .
+
+<https://example.org/archi/model/id-46627> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46627" .
+
+<https://example.org/archi/model/id-46630> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46630" .
+
+<https://example.org/archi/model/id-46632> a <https://purl.org/archimate#BusinessService>;
+  <https://purl.org/archimate#identifier> "id-46632" .
+
+<https://example.org/archi/model/id-46635> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46635" .
+
+<https://example.org/archi/model/id-46637> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46637" .
+
+<https://example.org/archi/model/id-46639> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46639" .
+
+<https://example.org/archi/model/id-46641> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46641" .
+
+<https://example.org/archi/model/id-46643> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46643" .
+
+<https://example.org/archi/model/id-46645> a <https://purl.org/archimate#BusinessService>;
+  <https://purl.org/archimate#identifier> "id-46645" .
+
+<https://example.org/archi/model/id-46647> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46647" .
+
+<https://example.org/archi/model/id-46649> a <https://purl.org/archimate#Product>;
+  <https://purl.org/archimate#identifier> "id-46649" .
+
+<https://example.org/archi/model/id-46651> a <https://purl.org/archimate#Meaning>;
+  <https://purl.org/archimate#identifier> "id-46651" .
+
+<https://example.org/archi/model/id-46653> a <https://purl.org/archimate#Meaning>;
+  <https://purl.org/archimate#identifier> "id-46653" .
+
+<https://example.org/archi/model/id-46655> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46655" .
+
+<https://example.org/archi/model/id-46657> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46657" .
+
+<https://example.org/archi/model/id-46659> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46659" .
+
+<https://example.org/archi/model/id-46661> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46661" .
+
+<https://example.org/archi/model/id-46665> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46665" .
+
+<https://example.org/archi/model/id-46667> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46667" .
+
+<https://example.org/archi/model/id-46672> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46672" .
+
+<https://example.org/archi/model/id-46684> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46684" .
+
+<https://example.org/archi/model/id-46685> a <https://purl.org/archimate#BusinessActor>;
+  <https://purl.org/archimate#identifier> "id-46685" .
+
+<https://example.org/archi/model/id-46687> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46687" .
+
+<https://example.org/archi/model/id-46688> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46688" .
+
+<https://example.org/archi/model/id-46689> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46689" .
+
+<https://example.org/archi/model/id-46690> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46690" .
+
+<https://example.org/archi/model/id-46691> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46691" .
+
+<https://example.org/archi/model/id-46692> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46692" .
+
+<https://example.org/archi/model/id-46693> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46693" .
+
+<https://example.org/archi/model/id-46694> a <https://purl.org/archimate#BusinessFunction>;
+  <https://purl.org/archimate#identifier> "id-46694" .
+
+<https://example.org/archi/model/id-46697> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46697" .
+
+<https://example.org/archi/model/id-46698> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46698" .
+
+<https://example.org/archi/model/id-46699> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46699" .
+
+<https://example.org/archi/model/id-46700> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46700" .
+
+<https://example.org/archi/model/id-46701> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46701" .
+
+<https://example.org/archi/model/id-46702> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46702" .
+
+<https://example.org/archi/model/id-46703> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46703" .
+
+<https://example.org/archi/model/id-46704> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46704" .
+
+<https://example.org/archi/model/id-46705> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46705" .
+
+<https://example.org/archi/model/id-46706> a <https://purl.org/archimate#BusinessObject>;
+  <https://purl.org/archimate#identifier> "id-46706" .
+
+<https://example.org/archi/model/id-46709> a <https://purl.org/archimate#BusinessCollaboration>;
+  <https://purl.org/archimate#identifier> "id-46709" .
+
+<https://example.org/archi/model/id-46710> a <https://purl.org/archimate#BusinessCollaboration>;
+  <https://purl.org/archimate#identifier> "id-46710" .
+
+<https://example.org/archi/model/id-46711> a <https://purl.org/archimate#BusinessRole>;
+  <https://purl.org/archimate#identifier> "id-46711" .
+
+<https://example.org/archi/model/id-46712> a <https://purl.org/archimate#BusinessCollaboration>;
+  <https://purl.org/archimate#identifier> "id-46712" .
+
+<https://example.org/archi/model/id-46715> a <https://purl.org/archimate#BusinessInterface>;
+  <https://purl.org/archimate#identifier> "id-46715" .
+
+<https://example.org/archi/model/id-46716> a <https://purl.org/archimate#BusinessInterface>;
+  <https://purl.org/archimate#identifier> "id-46716" .
+
+<https://example.org/archi/model/id-46717> a <https://purl.org/archimate#BusinessInterface>;
+  <https://purl.org/archimate#identifier> "id-46717" .
+
+<https://example.org/archi/model/id-46718> a <https://purl.org/archimate#BusinessInterface>;
+  <https://purl.org/archimate#identifier> "id-46718" .
+
+<https://example.org/archi/model/id-46719> a <https://purl.org/archimate#BusinessInterface>;
+  <https://purl.org/archimate#identifier> "id-46719" .
+
+<https://example.org/archi/model/id-46721> a <https://purl.org/archimate#BusinessEvent>;
+  <https://purl.org/archimate#identifier> "id-46721" .
+
+<https://example.org/archi/model/id-46722> a <https://purl.org/archimate#BusinessEvent>;
+  <https://purl.org/archimate#identifier> "id-46722" .
+
+<https://example.org/archi/model/id-46725> a <https://purl.org/archimate#BusinessProcess>;
+  <https://purl.org/archimate#identifier> "id-46725" .
+
+<https://example.org/archi/model/id-46730> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46730" .
+
+<https://example.org/archi/model/id-46733> a <https://purl.org/archimate#Meaning>;
+  <https://purl.org/archimate#identifier> "id-46733" .
+
+<https://example.org/archi/model/id-46754> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-46754" .
+
+<https://example.org/archi/model/id-46860> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46860" .
+
+<https://example.org/archi/model/id-46862> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46862" .
+
+<https://example.org/archi/model/id-46864> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46864" .
+
+<https://example.org/archi/model/id-46866> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46866" .
+
+<https://example.org/archi/model/id-46868> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46868" .
+
+<https://example.org/archi/model/id-46871> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46871" .
+
+<https://example.org/archi/model/id-46873> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46873" .
+
+<https://example.org/archi/model/id-46877> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46877" .
+
+<https://example.org/archi/model/id-46879> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46879" .
+
+<https://example.org/archi/model/id-46881> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46881" .
+
+<https://example.org/archi/model/id-46894> a <https://purl.org/archimate#ApplicationFunction>;
+  <https://purl.org/archimate#identifier> "id-46894" .
+
+<https://example.org/archi/model/id-46895> a <https://purl.org/archimate#ApplicationFunction>;
+  <https://purl.org/archimate#identifier> "id-46895" .
+
+<https://example.org/archi/model/id-46898> a <https://purl.org/archimate#DataObject>;
+  <https://purl.org/archimate#identifier> "id-46898" .
+
+<https://example.org/archi/model/id-46899> a <https://purl.org/archimate#DataObject>;
+  <https://purl.org/archimate#identifier> "id-46899" .
+
+<https://example.org/archi/model/id-46900> a <https://purl.org/archimate#DataObject>;
+  <https://purl.org/archimate#identifier> "id-46900" .
+
+<https://example.org/archi/model/id-46901> a <https://purl.org/archimate#DataObject>;
+  <https://purl.org/archimate#identifier> "id-46901" .
+
+<https://example.org/archi/model/id-46903> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46903" .
+
+<https://example.org/archi/model/id-46904> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46904" .
+
+<https://example.org/archi/model/id-46905> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46905" .
+
+<https://example.org/archi/model/id-46906> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46906" .
+
+<https://example.org/archi/model/id-46907> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46907" .
+
+<https://example.org/archi/model/id-46908> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46908" .
+
+<https://example.org/archi/model/id-46909> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46909" .
+
+<https://example.org/archi/model/id-46910> a <https://purl.org/archimate#ApplicationService>;
+  <https://purl.org/archimate#identifier> "id-46910" .
+
+<https://example.org/archi/model/id-46913> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46913" .
+
+<https://example.org/archi/model/id-46914> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46914" .
+
+<https://example.org/archi/model/id-46915> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46915" .
+
+<https://example.org/archi/model/id-46916> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46916" .
+
+<https://example.org/archi/model/id-46917> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46917" .
+
+<https://example.org/archi/model/id-46918> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46918" .
+
+<https://example.org/archi/model/id-46919> a <https://purl.org/archimate#ApplicationComponent>;
+  <https://purl.org/archimate#identifier> "id-46919" .
+
+<https://example.org/archi/model/id-46921> a <https://purl.org/archimate#ApplicationProcess>;
+  <https://purl.org/archimate#identifier> "id-46921" .
+
+<https://example.org/archi/model/id-46922> a <https://purl.org/archimate#ApplicationProcess>;
+  <https://purl.org/archimate#identifier> "id-46922" .
+
+<https://example.org/archi/model/id-46923> a <https://purl.org/archimate#ApplicationProcess>;
+  <https://purl.org/archimate#identifier> "id-46923" .
+
+<https://example.org/archi/model/id-46924> a <https://purl.org/archimate#ApplicationProcess>;
+  <https://purl.org/archimate#identifier> "id-46924" .
+
+<https://example.org/archi/model/id-47045> a <https://purl.org/archimate#Node>;
+  <https://purl.org/archimate#identifier> "id-47045" .
+
+<https://example.org/archi/model/id-47052> a <https://purl.org/archimate#CommunicationNetwork>;
+  <https://purl.org/archimate#identifier> "id-47052" .
+
+<https://example.org/archi/model/id-47054> a <https://purl.org/archimate#TechnologyInterface>;
+  <https://purl.org/archimate#identifier> "id-47054" .
+
+<https://example.org/archi/model/id-47056> a <https://purl.org/archimate#SystemSoftware>;
+  <https://purl.org/archimate#identifier> "id-47056" .
+
+<https://example.org/archi/model/id-47058> a <https://purl.org/archimate#TechnologyFunction>;
+  <https://purl.org/archimate#identifier> "id-47058" .
+
+<https://example.org/archi/model/id-47069> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47069" .
+
+<https://example.org/archi/model/id-47070> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47070" .
+
+<https://example.org/archi/model/id-47071> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47071" .
+
+<https://example.org/archi/model/id-47072> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47072" .
+
+<https://example.org/archi/model/id-47073> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47073" .
+
+<https://example.org/archi/model/id-47074> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47074" .
+
+<https://example.org/archi/model/id-47075> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47075" .
+
+<https://example.org/archi/model/id-47076> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47076" .
+
+<https://example.org/archi/model/id-47077> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47077" .
+
+<https://example.org/archi/model/id-47078> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47078" .
+
+<https://example.org/archi/model/id-47079> a <https://purl.org/archimate#Artifact>;
+  <https://purl.org/archimate#identifier> "id-47079" .
+
+<https://example.org/archi/model/id-47084> a <https://purl.org/archimate#TechnologyFunction>;
+  <https://purl.org/archimate#identifier> "id-47084" .
+
+<https://example.org/archi/model/id-47087> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47087" .
+
+<https://example.org/archi/model/id-47088> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47088" .
+
+<https://example.org/archi/model/id-47089> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47089" .
+
+<https://example.org/archi/model/id-47090> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47090" .
+
+<https://example.org/archi/model/id-47091> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47091" .
+
+<https://example.org/archi/model/id-47092> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47092" .
+
+<https://example.org/archi/model/id-47093> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47093" .
+
+<https://example.org/archi/model/id-47094> a <https://purl.org/archimate#Device>;
+  <https://purl.org/archimate#identifier> "id-47094" .
+
+<https://example.org/archi/model/id-47097> a <https://purl.org/archimate#CommunicationNetwork>;
+  <https://purl.org/archimate#identifier> "id-47097" .
+
+<https://example.org/archi/model/id-47098> a <https://purl.org/archimate#CommunicationNetwork>;
+  <https://purl.org/archimate#identifier> "id-47098" .
+
+<https://example.org/archi/model/id-47100> a <https://purl.org/archimate#TechnologyService>;
+  <https://purl.org/archimate#identifier> "id-47100" .
+
+<https://example.org/archi/model/id-47101> a <https://purl.org/archimate#TechnologyService>;
+  <https://purl.org/archimate#identifier> "id-47101" .
+
+<https://example.org/archi/model/id-47102> a <https://purl.org/archimate#TechnologyService>;
+  <https://purl.org/archimate#identifier> "id-47102" .
+
+<https://example.org/archi/model/id-47103> a <https://purl.org/archimate#TechnologyService>;
+  <https://purl.org/archimate#identifier> "id-47103" .
+
+<https://example.org/archi/model/id-47117> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47117" .
+
+<https://example.org/archi/model/id-47133> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47133" .
+
+<https://example.org/archi/model/id-47169> a <https://purl.org/archimate#DistributionNetwork>;
+  <https://purl.org/archimate#identifier> "id-47169" .
+
+<https://example.org/archi/model/id-47171> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47171" .
+
+<https://example.org/archi/model/id-47172> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47172" .
+
+<https://example.org/archi/model/id-47173> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47173" .
+
+<https://example.org/archi/model/id-47174> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47174" .
+
+<https://example.org/archi/model/id-47175> a <https://purl.org/archimate#Equipment>;
+  <https://purl.org/archimate#identifier> "id-47175" .
+
+<https://example.org/archi/model/id-47178> a <https://purl.org/archimate#Facility>;
+  <https://purl.org/archimate#identifier> "id-47178" .
+
+<https://example.org/archi/model/id-47201> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47201" .
+
+<https://example.org/archi/model/id-47202> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47202" .
+
+<https://example.org/archi/model/id-47203> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47203" .
+
+<https://example.org/archi/model/id-47204> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47204" .
+
+<https://example.org/archi/model/id-47205> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47205" .
+
+<https://example.org/archi/model/id-47206> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47206" .
+
+<https://example.org/archi/model/id-47207> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47207" .
+
+<https://example.org/archi/model/id-47208> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47208" .
+
+<https://example.org/archi/model/id-47209> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47209" .
+
+<https://example.org/archi/model/id-47210> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47210" .
+
+<https://example.org/archi/model/id-47211> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47211" .
+
+<https://example.org/archi/model/id-47212> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47212" .
+
+<https://example.org/archi/model/id-47213> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47213" .
+
+<https://example.org/archi/model/id-47214> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47214" .
+
+<https://example.org/archi/model/id-47215> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47215" .
+
+<https://example.org/archi/model/id-47216> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47216" .
+
+<https://example.org/archi/model/id-47217> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47217" .
+
+<https://example.org/archi/model/id-47218> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47218" .
+
+<https://example.org/archi/model/id-47219> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47219" .
+
+<https://example.org/archi/model/id-47220> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47220" .
+
+<https://example.org/archi/model/id-47221> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47221" .
+
+<https://example.org/archi/model/id-47222> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47222" .
+
+<https://example.org/archi/model/id-47223> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47223" .
+
+<https://example.org/archi/model/id-47224> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47224" .
+
+<https://example.org/archi/model/id-47225> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47225" .
+
+<https://example.org/archi/model/id-47226> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47226" .
+
+<https://example.org/archi/model/id-47227> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47227" .
+
+<https://example.org/archi/model/id-47228> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47228" .
+
+<https://example.org/archi/model/id-47229> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47229" .
+
+<https://example.org/archi/model/id-47230> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47230" .
+
+<https://example.org/archi/model/id-47231> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47231" .
+
+<https://example.org/archi/model/id-47232> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47232" .
+
+<https://example.org/archi/model/id-47233> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47233" .
+
+<https://example.org/archi/model/id-47234> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47234" .
+
+<https://example.org/archi/model/id-47235> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47235" .
+
+<https://example.org/archi/model/id-47236> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47236" .
+
+<https://example.org/archi/model/id-47237> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47237" .
+
+<https://example.org/archi/model/id-47238> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47238" .
+
+<https://example.org/archi/model/id-47239> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47239" .
+
+<https://example.org/archi/model/id-47240> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47240" .
+
+<https://example.org/archi/model/id-47241> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47241" .
+
+<https://example.org/archi/model/id-47242> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47242" .
+
+<https://example.org/archi/model/id-47243> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47243" .
+
+<https://example.org/archi/model/id-47244> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47244" .
+
+<https://example.org/archi/model/id-47245> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47245" .
+
+<https://example.org/archi/model/id-47246> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47246" .
+
+<https://example.org/archi/model/id-47247> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47247" .
+
+<https://example.org/archi/model/id-47248> a <https://purl.org/archimate#Outcome>;
+  <https://purl.org/archimate#identifier> "id-47248" .
+
+<https://example.org/archi/model/id-47249> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47249" .
+
+<https://example.org/archi/model/id-47250> a <https://purl.org/archimate#Driver>;
+  <https://purl.org/archimate#identifier> "id-47250" .
+
+<https://example.org/archi/model/id-47251> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47251" .
+
+<https://example.org/archi/model/id-47252> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47252" .
+
+<https://example.org/archi/model/id-47253> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47253" .
+
+<https://example.org/archi/model/id-47254> a <https://purl.org/archimate#Value>;
+  <https://purl.org/archimate#identifier> "id-47254" .
+
+<https://example.org/archi/model/id-47255> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47255" .
+
+<https://example.org/archi/model/id-47256> a <https://purl.org/archimate#Assessment>;
+  <https://purl.org/archimate#identifier> "id-47256" .
+
+<https://example.org/archi/model/id-47257> a <https://purl.org/archimate#Goal>;
+  <https://purl.org/archimate#identifier> "id-47257" .
+
+<https://example.org/archi/model/id-47259> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47259" .
+
+<https://example.org/archi/model/id-47260> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47260" .
+
+<https://example.org/archi/model/id-47261> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47261" .
+
+<https://example.org/archi/model/id-47262> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47262" .
+
+<https://example.org/archi/model/id-47263> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47263" .
+
+<https://example.org/archi/model/id-47264> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47264" .
+
+<https://example.org/archi/model/id-47265> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47265" .
+
+<https://example.org/archi/model/id-47266> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47266" .
+
+<https://example.org/archi/model/id-47267> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47267" .
+
+<https://example.org/archi/model/id-47268> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47268" .
+
+<https://example.org/archi/model/id-47269> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47269" .
+
+<https://example.org/archi/model/id-47270> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47270" .
+
+<https://example.org/archi/model/id-47271> a <https://purl.org/archimate#Stakeholder>;
+  <https://purl.org/archimate#identifier> "id-47271" .
+
+<https://example.org/archi/model/id-47347> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47347" .
+
+<https://example.org/archi/model/id-47354> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47354" .
+
+<https://example.org/archi/model/id-47356> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47356" .
+
+<https://example.org/archi/model/id-47358> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47358" .
+
+<https://example.org/archi/model/id-47379> a <https://purl.org/archimate#Deliverable>;
+  <https://purl.org/archimate#identifier> "id-47379" .
+
+<https://example.org/archi/model/id-47381> a <https://purl.org/archimate#Deliverable>;
+  <https://purl.org/archimate#identifier> "id-47381" .
+
+<https://example.org/archi/model/id-47392> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47392" .
+
+<https://example.org/archi/model/id-47393> a <https://purl.org/archimate#WorkPackage>;
+  <https://purl.org/archimate#identifier> "id-47393" .
+
+<https://example.org/archi/model/id-47396> a <https://purl.org/archimate#Plateau>;
+  <https://purl.org/archimate#identifier> "id-47396" .
+
+<https://example.org/archi/model/id-47501> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47501" .
+
+<https://example.org/archi/model/id-47502> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47502" .
+
+<https://example.org/archi/model/id-47503> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47503" .
+
+<https://example.org/archi/model/id-47504> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47504" .
+
+<https://example.org/archi/model/id-47505> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47505" .
+
+<https://example.org/archi/model/id-47506> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47506" .
+
+<https://example.org/archi/model/id-47508> a <https://purl.org/archimate#Location>;
+  <https://purl.org/archimate#identifier> "id-47508" .
+
+<https://example.org/archi/model/id-47509> a <https://purl.org/archimate#Location>;
+  <https://purl.org/archimate#identifier> "id-47509" .
+
+<https://example.org/archi/model/id-47510> a <https://purl.org/archimate#Location>;
+  <https://purl.org/archimate#identifier> "id-47510" .
+
+<https://example.org/archi/model/id-47511> a <https://purl.org/archimate#Location>;
+  <https://purl.org/archimate#identifier> "id-47511" .
+
+<https://example.org/archi/model/id-47786> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47786" .
+
+<https://example.org/archi/model/id-47787> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47787" .
+
+<https://example.org/archi/model/id-47788> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47788" .
+
+<https://example.org/archi/model/id-47789> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47789" .
+
+<https://example.org/archi/model/id-47822> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47822" .
+
+<https://example.org/archi/model/id-47823> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47823" .
+
+<https://example.org/archi/model/id-47824> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47824" .
+
+<https://example.org/archi/model/id-47825> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47825" .
+
+<https://example.org/archi/model/id-47826> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47826" .
+
+<https://example.org/archi/model/id-47827> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47827" .
+
+<https://example.org/archi/model/id-47862> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47862" .
+
+<https://example.org/archi/model/id-47863> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47863" .
+
+<https://example.org/archi/model/id-47864> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47864" .
+
+<https://example.org/archi/model/id-47865> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47865" .
+
+<https://example.org/archi/model/id-47866> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47866" .
+
+<https://example.org/archi/model/id-47884> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47884" .
+
+<https://example.org/archi/model/id-47885> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47885" .
+
+<https://example.org/archi/model/id-47910> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47910" .
+
+<https://example.org/archi/model/id-47911> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47911" .
+
+<https://example.org/archi/model/id-47912> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47912" .
+
+<https://example.org/archi/model/id-47913> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47913" .
+
+<https://example.org/archi/model/id-47914> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47914" .
+
+<https://example.org/archi/model/id-47915> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47915" .
+
+<https://example.org/archi/model/id-47966> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47966" .
+
+<https://example.org/archi/model/id-47967> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47967" .
+
+<https://example.org/archi/model/id-47968> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47968" .
+
+<https://example.org/archi/model/id-47969> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47969" .
+
+<https://example.org/archi/model/id-47970> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47970" .
+
+<https://example.org/archi/model/id-47971> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47971" .
+
+<https://example.org/archi/model/id-47972> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47972" .
+
+<https://example.org/archi/model/id-47973> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47973" .
+
+<https://example.org/archi/model/id-47974> a <https://purl.org/archimate#Grouping>;
+  <https://purl.org/archimate#identifier> "id-47974" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46292" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk2Pj4->
+  <https://purl.org/archimate#identifier> "id-46295" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46297" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46303" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTIzPj4->
+  <https://purl.org/archimate#identifier> "id-46977" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzA0Pj4->
+  <https://purl.org/archimate#identifier> "id-46972" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjE3Pj4->
+  <https://purl.org/archimate#identifier> "id-46930" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzAyPj4->
+  <https://purl.org/archimate#identifier> "id-46300" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk5Pj4->
+  <https://purl.org/archimate#identifier> "id-46857" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYwPj4->
+  <https://purl.org/archimate#identifier> "id-46859" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYyPj4->
+  <https://purl.org/archimate#identifier> "id-46861" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46305" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM3NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46374" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM4Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46385" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM5OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46398" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQxOD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46417" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzEwPj4->
+  <https://purl.org/archimate#identifier> "id-46308" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzI3Pj4->
+  <https://purl.org/archimate#identifier> "id-46326" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46314" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzE5Pj4->
+  <https://purl.org/archimate#identifier> "id-46317" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46424" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxMj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46402" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46388" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46368" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46320" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46550" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NTI-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46551" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU0Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46546" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU2NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46564" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU3OD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46577" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46323" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46445" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM3OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46378" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46408" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyNz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46426" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46428" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzU2Pj4->
+  <https://purl.org/archimate#identifier> "id-46416" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46380" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46328" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46553" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NDk-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46548" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NzY-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46575" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46572" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU2OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46568" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU3ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46573" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMzPj4->
+  <https://purl.org/archimate#identifier> "id-46331" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzNz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46436" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46438" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxMj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46397" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46389" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46367" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY2Pj4->
+  <https://purl.org/archimate#identifier> "id-46365" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46334" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46337" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46444" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46421" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46452" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46422" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyMj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46461" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46459" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46460" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46372" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46404" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ1OD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46457" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIxPj4->
+  <https://purl.org/archimate#identifier> "id-46403" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM5ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46393" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0Mz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46442" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY2Pj4->
+  <https://purl.org/archimate#identifier> "id-46423" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46400" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46440" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIxPj4->
+  <https://purl.org/archimate#identifier> "id-46392" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM3Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46376" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM5Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46395" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46430" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46446" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ1Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46455" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM3MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46370" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQxNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46414" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46419" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzMz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46432" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ1ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46453" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM5MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46390" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwNz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46406" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQxMz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46412" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ1MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46450" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46373" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM4ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46383" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQxMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46410" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46434" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46448" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46387" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46554" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NTk-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46558" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMxNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46555" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU3MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46570" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NTc-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46556" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2luZmx1ZW5jZT4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY1NjE-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46560" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMzNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46567" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU2Mz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46562" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU2OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46579" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU3ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46580" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM3OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46535" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM4ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46542" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY2Pj4->
+  <https://purl.org/archimate#identifier> "id-46541" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46536" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46582" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQwOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46538" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQxMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46581" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46566" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQyOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzMwPj4->
+  <https://purl.org/archimate#identifier> "id-46540" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQzNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46539" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46543" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY2Pj4->
+  <https://purl.org/archimate#identifier> "id-46545" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ0OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzY5Pj4->
+  <https://purl.org/archimate#identifier> "id-46537" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ1OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzIyPj4->
+  <https://purl.org/archimate#identifier> "id-46544" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46628" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46673" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46668" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46669" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46670" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY3Mj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46671" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjExPj4->
+  <https://purl.org/archimate#identifier> "id-46610", "id-46615" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjEzPj4->
+  <https://purl.org/archimate#identifier> "id-46612", "id-46614" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjE3Pj4->
+  <https://purl.org/archimate#identifier> "id-46616" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjMwPj4->
+  <https://purl.org/archimate#identifier> "id-46629" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46636" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY1Pj4->
+  <https://purl.org/archimate#identifier> "id-46664" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46666" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46618" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46620" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46638" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjYxPj4->
+  <https://purl.org/archimate#identifier> "id-46660" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyMz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46622" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjU5Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46656" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46624" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46634" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46654" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46663" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46644" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjI5ND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46633" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyNz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46626" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46640" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0Mz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46642" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1OT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46658" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46662" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYwOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46631" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NTk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46727" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjEzPj4->
+  <https://purl.org/archimate#identifier> "id-46732" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg4Pj4->
+  <https://purl.org/archimate#identifier> "id-46783" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg5Pj4->
+  <https://purl.org/archimate#identifier> "id-46750" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkzPj4->
+  <https://purl.org/archimate#identifier> "id-46734" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjExPj4->
+  <https://purl.org/archimate#identifier> "id-46729" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjMwPj4->
+  <https://purl.org/archimate#identifier> "id-46786" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46735" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkxPj4->
+  <https://purl.org/archimate#identifier> "id-46787" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46785" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46766" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkxPj4->
+  <https://purl.org/archimate#identifier> "id-46820" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkyPj4->
+  <https://purl.org/archimate#identifier> "id-46821" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjU1Pj4->
+  <https://purl.org/archimate#identifier> "id-46842" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MjkzPj4->
+  <https://purl.org/archimate#identifier> "id-46840" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYyNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46836" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46788" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjYxPj4->
+  <https://purl.org/archimate#identifier> "id-46745" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg3Pj4->
+  <https://purl.org/archimate#identifier> "id-46746" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46767" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjEzPj4->
+  <https://purl.org/archimate#identifier> "id-46771" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjI1Pj4->
+  <https://purl.org/archimate#identifier> "id-46838" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjYxPj4->
+  <https://purl.org/archimate#identifier> "id-46749" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY1Pj4->
+  <https://purl.org/archimate#identifier> "id-46743" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46758" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg3Pj4->
+  <https://purl.org/archimate#identifier> "id-46773" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46763" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjYzNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46779" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjQzPj4->
+  <https://purl.org/archimate#identifier> "id-46841" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjU5Pj4->
+  <https://purl.org/archimate#identifier> "id-46839" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY0NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjEzPj4->
+  <https://purl.org/archimate#identifier> "id-46751" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46822" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46819" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY1OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjI3Pj4->
+  <https://purl.org/archimate#identifier> "id-46837" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NTk1Pj4->
+  <https://purl.org/archimate#identifier> "id-46762" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjIxPj4->
+  <https://purl.org/archimate#identifier> "id-46740" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjMwPj4->
+  <https://purl.org/archimate#identifier> "id-46744" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46765" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM5Pj4->
+  <https://purl.org/archimate#identifier> "id-46737" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46793" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkwPj4->
+  <https://purl.org/archimate#identifier> "id-46761" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMwNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46791" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46759" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY2Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46757" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY3Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjYxPj4->
+  <https://purl.org/archimate#identifier> "id-46739" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY4Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46794" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY4OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkyPj4->
+  <https://purl.org/archimate#identifier> "id-46799" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY4OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46777" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY1Pj4->
+  <https://purl.org/archimate#identifier> "id-46736" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkyPj4->
+  <https://purl.org/archimate#identifier> "id-46772" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkzPj4->
+  <https://purl.org/archimate#identifier> "id-46795" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46778" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM3Pj4->
+  <https://purl.org/archimate#identifier> "id-46781" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg4Pj4->
+  <https://purl.org/archimate#identifier> "id-46789" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM1NT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46769" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5Mz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46784" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46748" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njg3Pj4->
+  <https://purl.org/archimate#identifier> "id-46800" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkyPj4->
+  <https://purl.org/archimate#identifier> "id-46798" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjM2MT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46776" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NwZWNpYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46775" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FnZ3JlZ2F0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46790" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NwZWNpYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46770" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc29jaWF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46782" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NwZWNpYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46774" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46796" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwNT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46792" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2NvbXBvc2l0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46760" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NwZWNpYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46764" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc29jaWF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46780" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcxMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Fzc2lnbm1lbnQ-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjkwPj4->
+  <https://purl.org/archimate#identifier> "id-46747" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcyMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM1Pj4->
+  <https://purl.org/archimate#identifier> "id-46752" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjQxPj4->
+  <https://purl.org/archimate#identifier> "id-46742" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjE3Pj4->
+  <https://purl.org/archimate#identifier> "id-46756" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjMwPj4->
+  <https://purl.org/archimate#identifier> "id-46741" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcyNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjMyOT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46768" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzA0Pj4->
+  <https://purl.org/archimate#identifier> "id-46962" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTEzPj4->
+  <https://purl.org/archimate#identifier> "id-46964" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE0Pj4->
+  <https://purl.org/archimate#identifier> "id-46950" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE1Pj4->
+  <https://purl.org/archimate#identifier> "id-46929" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2MD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE4Pj4->
+  <https://purl.org/archimate#identifier> "id-46938" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE2Pj4->
+  <https://purl.org/archimate#identifier> "id-46932" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE3Pj4->
+  <https://purl.org/archimate#identifier> "id-46968" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2Mj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwND4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46949" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE2Pj4->
+  <https://purl.org/archimate#identifier> "id-46935" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE3Pj4->
+  <https://purl.org/archimate#identifier> "id-46958" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2Nj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODcxPj4->
+  <https://purl.org/archimate#identifier> "id-47024" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg2OD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjQ5Nz4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46976" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg3MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODczPj4->
+  <https://purl.org/archimate#identifier> "id-47023" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg3Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODY2Pj4->
+  <https://purl.org/archimate#identifier> "id-47028" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg3Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODcxPj4->
+  <https://purl.org/archimate#identifier> "id-47026" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg3Nz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODczPj4->
+  <https://purl.org/archimate#identifier> "id-47025" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg3OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjUwMT4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46951" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg4MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODcxPj4->
+  <https://purl.org/archimate#identifier> "id-47029" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg4MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODczPj4->
+  <https://purl.org/archimate#identifier> "id-47027" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg4MT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODc3Pj4->
+  <https://purl.org/archimate#identifier> "id-47030" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FjY2Vzcz4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY4OTk-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46955" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg5ND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FjY2Vzcz4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY5MDE-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46966" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg5NT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2FjY2Vzcz4gPGh0dHBzOi8vZXhhbXBsZS5vcmcvYXJjaGkvbW9kZWwvaWQtNDY5MDA-Pj4=>
+  <https://purl.org/archimate#identifier> "id-46942" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00Njg5OT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwNj4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46947" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwMD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjY5OD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46954" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjcwMD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46946" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2MzA0Pj4->
+  <https://purl.org/archimate#identifier> "id-46936" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjM1Pj4->
+  <https://purl.org/archimate#identifier> "id-46971" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjI1Pj4->
+  <https://purl.org/archimate#identifier> "id-46943" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwNj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46963" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Mjk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46956" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjI3Pj4->
+  <https://purl.org/archimate#identifier> "id-46934" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwOT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjU5Pj4->
+  <https://purl.org/archimate#identifier> "id-46975" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYwPj4->
+  <https://purl.org/archimate#identifier> "id-46931" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYyPj4->
+  <https://purl.org/archimate#identifier> "id-46948" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODY0Pj4->
+  <https://purl.org/archimate#identifier> "id-46945" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxMz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjMwPj4->
+  <https://purl.org/archimate#identifier> "id-46978" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYwPj4->
+  <https://purl.org/archimate#identifier> "id-46952" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYyPj4->
+  <https://purl.org/archimate#identifier> "id-46927" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46941" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE4Pj4->
+  <https://purl.org/archimate#identifier> "id-46940" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46970" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYyPj4->
+  <https://purl.org/archimate#identifier> "id-46969" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODY0Pj4->
+  <https://purl.org/archimate#identifier> "id-46933" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE2Pj4->
+  <https://purl.org/archimate#identifier> "id-46965" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxNz4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2Njk0Pj4->
+  <https://purl.org/archimate#identifier> "id-46974" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYwPj4->
+  <https://purl.org/archimate#identifier> "id-46961" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2ODYyPj4->
+  <https://purl.org/archimate#identifier> "id-46953" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTE1Pj4->
+  <https://purl.org/archimate#identifier> "id-46928" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3JlYWxpemF0aW9uPiA8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkwOD4-Pg==>
+  <https://purl.org/archimate#identifier> "id-46939" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkxOD4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3NlcnZpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NjY3Pj4->
+  <https://purl.org/archimate#identifier> "id-46973" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkyMT4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTI0Pj4->
+  <https://purl.org/archimate#identifier> "id-46937" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkyMj4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI2Zsb3c-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2NzI1Pj4->
+  <https://purl.org/archimate#identifier> "id-46960" .
+
+<urn:rdf4j:triple:PDw8aHR0cHM6Ly9leGFtcGxlLm9yZy9hcmNoaS9tb2RlbC9pZC00NjkyND4gPGh0dHBzOi8vcHVybC5vcmcvYXJjaGltYXRlI3RyaWdnZXJpbmc-IDxodHRwczovL2V4YW1wbGUub3JnL2FyY2hpL21vZGVsL2lkLTQ2OTIyPj4->
+  <https://purl.org/archimate#identifier> "id-46926" .
