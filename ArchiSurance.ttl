@@ -1640,7 +1640,8 @@ ex:id-46366 <https://purl.org/archimate#realization> ex:id-46316 .
 
 ex:id-46369 <https://purl.org/archimate#influence> ex:id-46557 .
 
-<< ex:id-46369 <https://purl.org/archimate#influence> ex:id-46557 >> archimate:identifier "id-46556" .
+<< ex:id-46369 <https://purl.org/archimate#influence> ex:id-46557 >> archimate:identifier "id-46556" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46361 <https://purl.org/archimate#composition> ex:id-46384 .
 
@@ -2440,7 +2441,8 @@ ex:id-46914 <https://purl.org/archimate#serving> ex:id-46667 .
 
 ex:id-46895 <https://purl.org/archimate#access> ex:id-46900 .
 
-<< ex:id-46895 <https://purl.org/archimate#access> ex:id-46900 >> archimate:identifier "id-46942" .
+<< ex:id-46895 <https://purl.org/archimate#access> ex:id-46900 >> archimate:identifier "id-46942" ;
+  archimate:accessType "write" .
 
 ex:id-46905 <https://purl.org/archimate#serving> ex:id-46625 .
 
@@ -2510,7 +2512,8 @@ ex:id-46900 <https://purl.org/archimate#realization> ex:id-46698 .
 
 ex:id-46894 <https://purl.org/archimate#access> ex:id-46899 .
 
-<< ex:id-46894 <https://purl.org/archimate#access> ex:id-46899 >> archimate:identifier "id-46955" .
+<< ex:id-46894 <https://purl.org/archimate#access> ex:id-46899 >> archimate:identifier "id-46955" ;
+  archimate:accessType "write" .
 
 ex:id-46907 <https://purl.org/archimate#serving> ex:id-46294 .
 
@@ -2544,7 +2547,8 @@ ex:id-46917 <https://purl.org/archimate#flow> ex:id-46916 .
 
 ex:id-46894 <https://purl.org/archimate#access> ex:id-46901 .
 
-<< ex:id-46894 <https://purl.org/archimate#access> ex:id-46901 >> archimate:identifier "id-46966" .
+<< ex:id-46894 <https://purl.org/archimate#access> ex:id-46901 >> archimate:identifier "id-46966" ;
+  archimate:accessType "write" .
 
 ex:id-46304 <https://purl.org/archimate#flow> ex:id-46862 .
 
@@ -3062,7 +3066,8 @@ ex:id-46499 <https://purl.org/archimate#realization> ex:id-47252 .
 
 ex:id-47261 <https://purl.org/archimate#influence> ex:id-47263 .
 
-<< ex:id-47261 <https://purl.org/archimate#influence> ex:id-47263 >> archimate:identifier "id-47276" .
+<< ex:id-47261 <https://purl.org/archimate#influence> ex:id-47263 >> archimate:identifier "id-47276" ;
+  archimate:influenceModifier "++" .
 
 ex:id-47263 <https://purl.org/archimate#association> ex:id-46552 .
 
@@ -3114,27 +3119,33 @@ ex:id-47208 <https://purl.org/archimate#association> ex:id-47263 .
 
 ex:id-46499 <https://purl.org/archimate#influence> ex:id-47252 .
 
-<< ex:id-46499 <https://purl.org/archimate#influence> ex:id-47252 >> archimate:identifier "id-47289" .
+<< ex:id-46499 <https://purl.org/archimate#influence> ex:id-47252 >> archimate:identifier "id-47289" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46512 <https://purl.org/archimate#influence> ex:id-46499 .
 
-<< ex:id-46512 <https://purl.org/archimate#influence> ex:id-46499 >> archimate:identifier "id-47290" .
+<< ex:id-46512 <https://purl.org/archimate#influence> ex:id-46499 >> archimate:identifier "id-47290" ;
+  archimate:influenceModifier "++" .
 
 ex:id-46499 <https://purl.org/archimate#influence> ex:id-47249 .
 
-<< ex:id-46499 <https://purl.org/archimate#influence> ex:id-47249 >> archimate:identifier "id-47291" .
+<< ex:id-46499 <https://purl.org/archimate#influence> ex:id-47249 >> archimate:identifier "id-47291" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46578 <https://purl.org/archimate#influence> ex:id-47247 .
 
-<< ex:id-46578 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47292" .
+<< ex:id-46578 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47292" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47262 <https://purl.org/archimate#influence> ex:id-47263 .
 
-<< ex:id-47262 <https://purl.org/archimate#influence> ex:id-47263 >> archimate:identifier "id-47293" .
+<< ex:id-47262 <https://purl.org/archimate#influence> ex:id-47263 >> archimate:identifier "id-47293" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47259 <https://purl.org/archimate#influence> ex:id-47261 .
 
-<< ex:id-47259 <https://purl.org/archimate#influence> ex:id-47261 >> archimate:identifier "id-47294" .
+<< ex:id-47259 <https://purl.org/archimate#influence> ex:id-47261 >> archimate:identifier "id-47294" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47239 <https://purl.org/archimate#aggregation> ex:id-47250 .
 
@@ -3146,7 +3157,8 @@ ex:id-47247 <https://purl.org/archimate#association> ex:id-46565 .
 
 ex:id-46517 <https://purl.org/archimate#influence> ex:id-47252 .
 
-<< ex:id-46517 <https://purl.org/archimate#influence> ex:id-47252 >> archimate:identifier "id-47297" .
+<< ex:id-46517 <https://purl.org/archimate#influence> ex:id-47252 >> archimate:identifier "id-47297" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47259 <https://purl.org/archimate#association> ex:id-47239 .
 
@@ -3170,7 +3182,8 @@ ex:id-47259 <https://purl.org/archimate#association> ex:id-47250 .
 
 ex:id-47261 <https://purl.org/archimate#influence> ex:id-47259 .
 
-<< ex:id-47261 <https://purl.org/archimate#influence> ex:id-47259 >> archimate:identifier "id-47303" .
+<< ex:id-47261 <https://purl.org/archimate#influence> ex:id-47259 >> archimate:identifier "id-47303" ;
+  archimate:influenceModifier "-" .
 
 ex:id-46557 <https://purl.org/archimate#association> ex:id-47263 .
 
@@ -3178,7 +3191,8 @@ ex:id-46557 <https://purl.org/archimate#association> ex:id-47263 .
 
 ex:id-46571 <https://purl.org/archimate#influence> ex:id-46578 .
 
-<< ex:id-46571 <https://purl.org/archimate#influence> ex:id-46578 >> archimate:identifier "id-47305" .
+<< ex:id-46571 <https://purl.org/archimate#influence> ex:id-46578 >> archimate:identifier "id-47305" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47259 <https://purl.org/archimate#association> ex:id-46563 .
 
@@ -3246,15 +3260,18 @@ ex:id-47261 <https://purl.org/archimate#association> ex:id-46563 .
 
 ex:id-47247 <https://purl.org/archimate#influence> ex:id-47250 .
 
-<< ex:id-47247 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47322" .
+<< ex:id-47247 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47322" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47249 <https://purl.org/archimate#influence> ex:id-47250 .
 
-<< ex:id-47249 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47323" .
+<< ex:id-47249 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47323" ;
+  archimate:influenceModifier "-" .
 
 ex:id-46565 <https://purl.org/archimate#influence> ex:id-47247 .
 
-<< ex:id-46565 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47324" .
+<< ex:id-46565 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47324" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47244 <https://purl.org/archimate#association> ex:id-47250 .
 
@@ -3266,19 +3283,23 @@ ex:id-46557 <https://purl.org/archimate#realization> ex:id-46565 .
 
 ex:id-47257 <https://purl.org/archimate#influence> ex:id-47248 .
 
-<< ex:id-47257 <https://purl.org/archimate#influence> ex:id-47248 >> archimate:identifier "id-47327" .
+<< ex:id-47257 <https://purl.org/archimate#influence> ex:id-47248 >> archimate:identifier "id-47327" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46574 <https://purl.org/archimate#influence> ex:id-47247 .
 
-<< ex:id-46574 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47328" .
+<< ex:id-46574 <https://purl.org/archimate#influence> ex:id-47247 >> archimate:identifier "id-47328" ;
+  archimate:influenceModifier "++" .
 
 ex:id-46569 <https://purl.org/archimate#influence> ex:id-47249 .
 
-<< ex:id-46569 <https://purl.org/archimate#influence> ex:id-47249 >> archimate:identifier "id-47329" .
+<< ex:id-46569 <https://purl.org/archimate#influence> ex:id-47249 >> archimate:identifier "id-47329" ;
+  archimate:influenceModifier "++" .
 
 ex:id-47247 <https://purl.org/archimate#influence> ex:id-47248 .
 
-<< ex:id-47247 <https://purl.org/archimate#influence> ex:id-47248 >> archimate:identifier "id-47330" .
+<< ex:id-47247 <https://purl.org/archimate#influence> ex:id-47248 >> archimate:identifier "id-47330" ;
+  archimate:influenceModifier "+" .
 
 ex:id-47256 <https://purl.org/archimate#association> ex:id-46565 .
 
@@ -3298,7 +3319,8 @@ ex:id-47245 <https://purl.org/archimate#association> ex:id-47250 .
 
 ex:id-46563 <https://purl.org/archimate#influence> ex:id-46574 .
 
-<< ex:id-46563 <https://purl.org/archimate#influence> ex:id-46574 >> archimate:identifier "id-47335" .
+<< ex:id-46563 <https://purl.org/archimate#influence> ex:id-46574 >> archimate:identifier "id-47335" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46336 <https://purl.org/archimate#influence> ex:id-46569 .
 
@@ -3318,7 +3340,8 @@ ex:id-47257 <https://purl.org/archimate#aggregation> ex:id-47252 .
 
 ex:id-47248 <https://purl.org/archimate#influence> ex:id-47250 .
 
-<< ex:id-47248 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47340" .
+<< ex:id-47248 <https://purl.org/archimate#influence> ex:id-47250 >> archimate:identifier "id-47340" ;
+  archimate:influenceModifier "+" .
 
 ex:id-46302 <https://purl.org/archimate#triggering> ex:id-46339 .
 
